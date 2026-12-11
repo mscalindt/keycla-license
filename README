@@ -7,9 +7,9 @@ Here is a detailed breakdown of the peculiarities and any differences:
 
 (1) The license name hints at a CLA (Contributor License Agreement) document,
     an ancillary part of licensing. KEYCLA specifically, due to its licensing
-    conditions, can accommodate two very simple forms of CLA. And in fact, for
+    conditions, can accommodate two very simple forms of CLA. In fact, for
     convenience, they have already been crafted and included as ready-to-use
-    templates, in the license source directory.
+    templates in the source directory of the license.
 
 (2) The license disclaimer is noticeably short compared to either BSD-0/BSD-2,
     mostly blending seamlessly with any general license disclaimer text, while
